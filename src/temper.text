@@ -1,0 +1,18 @@
+{/* <source src="https://v1.pinimg.com/videos/mc/720p/9f/36/54/9f36540173df58d7946faf1d18374e1f.mp4" type="video/mp4" /> */}
+
+      {/* bg-no-repeat bg-cover bg-center */}
+      {/* bg-[url('https://i.pinimg.com/736x/99/cc/ec/99ccec3c2c44a207d6cb8a315e026f5f.jpg')] */}
+
+https://v1.pinimg.com/videos/mc/720p/fb/76/b3/fb76b3ae0bdac86bb805f436b5f00a4d.mp4
+
+https://v1.pinimg.com/videos/mc/720p/06/cf/db/06cfdb6093bac74333595a75fe14f4f5.mp4
+
+
+<h1 className='text-white'>Cutieeeeeee's Here Wooaaaaaaaaaa</h1>
+        <button 
+        onClick={()=>{
+          nav('/')
+        }}
+        className='px-5 py-2 bg-pink-700 rounded-full text-white'>
+          Sparks
+        </button>
